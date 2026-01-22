@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.anav{
+    width: 100%;
+    height: 100px;
+    box-shadow: 0px 3px 14px rgba(0, 0, 0, 0.203);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+.anav > img{
+    width: 140px;
+    height: 140px;
+}
+.alldetails{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 80%;
+    height: 480px;
+    margin: 2% auto;
+    /* background-color: antiquewhite; */
+    display: flex;
+    flex-wrap: wrap;
+    padding: 20px 0px 20px 160px;
+    gap: 100px;
+   /* justify-content: center;  */
+}
+.adddesh{
+    background-color: white;
+    width: 180px;
+    height: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    border-radius: 10px;
+    box-shadow: 8px 4px 8px rgb(167, 167, 167);
+}
+.adddesh > i{
+    scale: 1.6;
+}
+.adddesh > a{
+    text-decoration: none;
+    color: black;
+}
+.adddesh > a:hover{
+    color: red;
+}
+
+
+
+
+
+                /*                  add     item                      */
+
+
+.addicontainer{
+    width: 100%;
+    height: 500px;
+    /* background-color: antiquewhite; */
+}
+.alladd{
+    margin: 4% auto;
+    width: 60%;
+    height: 380px;
+    background-color: rgba(232, 229, 229, 0.511);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+    border: 1px solid red;
+    border-radius: 6px;
+}
+.addi > input{
+    width: 280px;
+    border: none;
+    border-radius: 2px;
+    padding: 6px;
+    border-bottom: 1px solid rgb(111, 111, 111);
+}
+.addi > label{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.addim{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    margin-left:-28px;
+    gap: 30px;
+}
+.addname{
+    display: flex;
+    gap: 30px;
+}
+.adddes{
+    display: flex;
+    margin-right:38px;
+    gap: 30px;
+}
+.addprice{
+    display: flex;
+    gap: 30px;
+ }
+ 
+.addi > button {
+    color: white;
+    width: 140px;
+    padding: 6px;
+    background:linear-gradient(to right,#ff2c2c,darkred);
+    border: none;
+    border-radius: 8px;
+}
+
+
+
+
+
+               /*          veiw product            */
+
+
+.viewtable
+{
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 1em;
+    min-width: 80%;
+    margin: 10% auto;
+    border-radius: 6px;
+    box-shadow: 6px 6px 18px rgb(194, 194, 194);
+}
+
+.viewtable thead tr{
+
+    color: rgb(220, 3, 3);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* background-color: rgb(254, 79, 79); */
+    border: 1px solid red;
+    text-align: left;
+    /* font-weight: bold; */
+}
+
+.viewtable th,.viewtable td{
+
+    text-align: center;
+    padding: 12px 15px;
+
+}
+
+.viewtable tbody td{
+    padding: 18px 0;
+    text-align: center;
+}
+
+.viewtable tbody tr{
+
+    border-bottom: 1px solid #dddddd;
+    
+}
+.viewtable tbody tr:nth-of-type(even){
+
+    background-color: #f3f3f3;
+    
+}
+.viewtable tbody tr:last-of-type{
+
+    border-bottom: 1px solid red;
+   
+}
+
+
+
+
+
+               /*         order   product            */
+
+
+.viewordertable
+{
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 1em;
+    min-width: 80%;
+    margin: 10% auto;
+    border-radius: 6px;
+    box-shadow: 6px 6px 18px rgb(194, 194, 194);
+}
+
+.viewordertable thead tr{
+
+    color: rgb(220, 3, 3);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* background-color: rgb(254, 79, 79); */
+    border: 1px solid red;
+    text-align: left;
+    /* font-weight: bold; */
+}
+
+.viewordertable th,.viewtable td{
+
+    padding: 12px 15px;
+
+}
+
+.viewordertable tbody td{
+    padding: 18px 0;
+}
+
+.viewordertable tbody tr{
+
+    border-bottom: 1px solid #dddddd;
+    
+}
+.viewordertable tbody tr:nth-of-type(even){
+
+    background-color: #f3f3f3;
+    
+}
+.viewordertable tbody tr:last-of-type{
+
+    border-bottom: 1px solid red;
+   
+}
+               /*    user   product            */
+
+
+.viewusertable
+{
+    border-collapse: collapse;
+    margin: 25px 0;
+    font-size: 1em;
+    min-width: 80%;
+    margin: auto;
+    border-radius: 6px;
+    box-shadow: 6px 6px 18px rgb(194, 194, 194);
+}
+
+.viewusertable thead tr{
+
+    color: rgb(220, 3, 3);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* background-color: rgb(254, 79, 79); */
+    border: 1px solid red;
+    text-align: left;
+    /* font-weight: bold; */
+}
+
+.viewusertable th,.viewtable td{
+    text-align: center;
+    padding: 12px 1px;
+
+}
+
+.viewusertable tbody td{
+    text-align: center;
+    padding: 10px 0;
+}
+
+.viewusertable tbody tr{
+
+    border-bottom: 1px solid #dddddd;
+    
+}
+.viewusertable tbody tr:nth-of-type(even){
+
+    background-color: #f3f3f3;
+    
+}
+.viewusertable tbody tr:last-of-type{
+
+    border-bottom: 1px solid red;
+   
+}

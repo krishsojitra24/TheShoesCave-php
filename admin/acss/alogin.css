@@ -1,0 +1,71 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+/*           log in form                      */
+
+
+.logincontainer{
+    width: 100vw;
+    height: 100vh;
+    background-color: white;
+    overflow: hidden;
+    font-family: sans-serif;
+}
+.loginimg{
+    display: flex;
+    justify-content: center;
+}
+.loginimg > img{
+    width: 140px;
+    height: 140px;
+}
+.loginbox{
+    width: 380px;
+    height: 480px;
+    position:relative;
+    margin:5% auto;
+    background-color: white;
+    border: 2px solid #ff2c2c;
+    border-radius: 10px;
+    padding: 5px;
+    overflow: hidden;
+    box-shadow: 0px 0px 16px 4px #d6d5d5;
+}
+.loginform{
+    margin: auto;
+    width: 280px;
+}
+.loginput{
+    width: 100%;
+    padding: 10px 0;
+    margin: 15px 0;
+    border-left: 0;
+    border-top: 0;
+    border-right: 0;
+    border-bottom: 1px solid #999;
+    outline: none;
+    background: transparent;
+}
+.logsubmit{
+    width: 85%;
+    padding: 10px 30px;
+    cursor: pointer;
+    display: block;
+    margin: auto;
+    background: linear-gradient(to right,#ff2c2c,white);
+    border: 0;
+    outline: none;
+    border-radius: 30px;    
+}
+.logincheck{
+    margin: 30px 10px 30px 0;
+}
+.loginform > span{
+    color: #484848;
+    font-size: 14px;
+    /* bottom: 68px; */
+    /* position: absolute; */
+}
+
